@@ -1,10 +1,19 @@
+# CustomSurgeList — 廣告／追蹤封鎖
+# 策略：REJECT-DROP（主動丟包，避免 App 無限重試）
+# 每行一條 Surge 規則，不需寫 policy。
+
+# ── Amazon 追蹤 ──
 DOMAIN,analytics.s3.amazonaws.com
 DOMAIN,analyticsengine.s3.amazonaws.com
-DOMAIN,appmetrica.yandex.ru
+DOMAIN,affiliationjs.s3.amazonaws.com
+
+# ── 廣告平台 ──
 DOMAIN,ads.pinterest.com
 DOMAIN,ads.tiktok.com
 DOMAIN,business-api.tiktok.com
+
+# ── 分析／錯誤回報 ──
+DOMAIN,appmetrica.yandex.ru
 DOMAIN,app.getsentry.com
 DOMAIN,browser.sentry-cdn.com
 DOMAIN-SUFFIX,bugsnag.com
-DOMAIN,affiliationjs.s3.amazonaws.com
