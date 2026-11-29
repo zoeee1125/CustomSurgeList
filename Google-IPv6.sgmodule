@@ -1,0 +1,12 @@
+#!name=Google 搜尋走 IPv6
+#!desc=讓 Google 搜尋透過 IPv6 連線，避開 WARP 共用 IPv4 出口造成的 CAPTCHA。查不到 AAAA 時自動退回 IPv4；停用即可完全還原。
+#!system=ios
+
+[Script]
+google-ipv6 = type=dns,script-path=https://raw.githubusercontent.com/zoeee1125/CustomSurgeList/main/scripts/google-ipv6.js,timeout=5
+
+[Host]
+www.google.com = script:google-ipv6
+google.com = script:google-ipv6
+www.google.com.tw = script:google-ipv6
+google.com.tw = script:google-ipv6
