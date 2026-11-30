@@ -12,3 +12,7 @@ DOMAIN,www.dcard.tw
 DOMAIN,xlate.dcard.tw
 DOMAIN,moderator.dcard.tw
 DOMAIN-SUFFIX,ptt.cc
+
+# ── 中國站：經 WARP 連線會被重置，改為直連 ──
+# 喵靈科技（大連）／飛智散熱器工具與固件服務，Alibaba Cloud 上海 47.123.3.46
+DOMAIN-SUFFIX,czryz.ink
