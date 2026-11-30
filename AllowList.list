@@ -5,3 +5,10 @@
 
 DOMAIN,i.lcsignx.com
 DOMAIN,captive.apple.com
+
+# ── 使用者自訂（保留區，勿覆蓋）──
+DOMAIN,megapx-assets.dcard.tw
+DOMAIN,www.dcard.tw
+DOMAIN,xlate.dcard.tw
+DOMAIN,moderator.dcard.tw
+DOMAIN-SUFFIX,ptt.cc
