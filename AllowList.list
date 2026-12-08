@@ -21,3 +21,69 @@ DOMAIN,fase.idv.tw
 # ── 中國站：經 WARP 連線會被重置，改為直連 ──
 # 喵靈科技（大連）／飛智散熱器工具與固件服務，Alibaba Cloud 上海 47.123.3.46
 DOMAIN-SUFFIX,czryz.ink
+
+# ── 台灣金融機構（海外 IP 會被風控、擋登入，一律直連）──
+# 政府與教育
+DOMAIN-SUFFIX,gov.tw
+DOMAIN-SUFFIX,edu.tw
+# 國泰
+DOMAIN-SUFFIX,cathaybk.com.tw
+DOMAIN-SUFFIX,cathayholdings.com
+# 玉山
+DOMAIN-SUFFIX,esunbank.com.tw
+# 中信
+DOMAIN-SUFFIX,ctbcbank.com
+# 台新
+DOMAIN-SUFFIX,taishinbank.com.tw
+# 台北富邦
+DOMAIN-SUFFIX,taipeifubon.com.tw
+DOMAIN-SUFFIX,fubon.com
+# 兆豐
+DOMAIN-SUFFIX,megabank.com.tw
+# 第一
+DOMAIN-SUFFIX,firstbank.com.tw
+# 華南
+DOMAIN-SUFFIX,hncb.com.tw
+# 合庫
+DOMAIN-SUFFIX,tcb-bank.com.tw
+# 土銀
+DOMAIN-SUFFIX,landbank.com.tw
+# 彰銀
+DOMAIN-SUFFIX,chb.com.tw
+# 台銀
+DOMAIN-SUFFIX,bot.com.tw
+# 元大
+DOMAIN-SUFFIX,yuanta.com.tw
+# 永豐
+DOMAIN-SUFFIX,sinopac.com
+# 上海商銀
+DOMAIN-SUFFIX,scsb.com.tw
+# 聯邦
+DOMAIN-SUFFIX,ubot.com.tw
+# 滙豐
+DOMAIN-SUFFIX,hsbc.com.tw
+# 星展（含原花旗台灣）
+DOMAIN-SUFFIX,dbs.com.tw
+DOMAIN-SUFFIX,citibank.com.tw
+# 新光
+DOMAIN-SUFFIX,skbank.com.tw
+# 王道
+DOMAIN-SUFFIX,obank.com
+# 安泰
+DOMAIN-SUFFIX,entiebank.com.tw
+# 遠東
+DOMAIN-SUFFIX,feib.com.tw
+# 高雄銀
+DOMAIN-SUFFIX,bok.com.tw
+# 陽信
+DOMAIN-SUFFIX,sunnybank.com.tw
+# 渣打
+DOMAIN-SUFFIX,scb.com.tw
+# 純網銀
+DOMAIN-SUFFIX,nextbank.com.tw
+DOMAIN-SUFFIX,linebank.com.tw
+DOMAIN-SUFFIX,rakuten.com.tw
+# 財金／聯合信用卡／台灣行動支付
+DOMAIN-SUFFIX,fisc.com.tw
+DOMAIN-SUFFIX,nccc.com.tw
+DOMAIN-SUFFIX,twmp.com.tw
